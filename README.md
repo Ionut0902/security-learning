@@ -30,7 +30,10 @@ Economic Informatics. Aiming for a career in cybersecurity.
 - [x] Bandit Level 15 → 16    
 - [x] Bandit Level 16 → 17    
 - [x] Bandit Level 17 → 18    
-- [x] Bandit Level 18 → 19   
+- [x] Bandit Level 18 → 19
+- [x] Bandit Level 19 → 20   
+- [x] Bandit Level 20 → 21
+
 
 ### CyLab Academy / picoCTF
 - [x] The Beginner's Guide to the Challenge Library (100% Completed)
